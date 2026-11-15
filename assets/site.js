@@ -91,10 +91,8 @@
     }
 
     /* 2) … dann alles SCHREIBEN (kein Layout-Thrashing) */
-    if (isS ? y < 12 : y > 48) { isS = !isS; if (hdr) hdr.classList.toggle('s', isS); }
     if (prog) prog.style.transform = 'scaleX(' + Math.min(1, y / max) + ')';
     if (!reduce) {
-      if (heroWrap && y < vh * 1.6) heroWrap.style.transform = 'translateY(' + (y * 0.12) + 'px)';
       if (y < vh * 1.6) blobs.forEach(function (b) { b.style.transform = 'translateY(' + (y * (+b.dataset.p || 0)) + 'px)'; });
       arts.forEach(function (a, i) { if (artY[i] !== null) a.style.setProperty('--py', artY[i] + 'px'); });
     }

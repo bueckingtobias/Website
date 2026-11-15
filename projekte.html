@@ -29,10 +29,10 @@
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <link rel="icon" type="image/png" href="/favicon.png" />
 
-  <meta name="theme-color" content="#13281c" />
+  <meta name="theme-color" content="#15271d" />
   <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="assets/chrome.css?v=2" />
-  <link rel="stylesheet" href="assets/site.css?v=3" />
+  <link rel="stylesheet" href="assets/chrome.css?v=4" />
+  <link rel="stylesheet" href="assets/site.css?v=4" />
 </head>
 
 <body class="sx-page">
@@ -41,110 +41,75 @@
       <a class="sx-brand" href="index.html" aria-label="Bücking Immobilien – zur Startseite">
         <img class="sx-logo" src="logo.png" alt="Bücking Immobilien GmbH &amp; Co. KG" width="1088" height="368" />
       </a>
-      <a class="sx-cta" href="kontakt.html">Kontakt</a>
       <button class="sx-burger" id="sxBurger" type="button" aria-expanded="false" aria-controls="sxDrawer" aria-label="Menü öffnen">
         <svg viewBox="0 0 24 24" aria-hidden="true"><line class="l1" x1="3" y1="7" x2="21" y2="7"/><line class="l2" x1="3" y1="12" x2="21" y2="12"/><line class="l3" x1="3" y1="17" x2="21" y2="17"/></svg>
       </button>
     </div>
     <nav class="sx-nav" aria-label="Hauptnavigation">
-      <ul><li><a href="index.html">Home</a></li><li><a href="projekte.html" aria-current="page">Projekte</a></li><li><a href="unternehmen.html">Unternehmen</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="projekte.html" aria-current="page">Projekte</a></li><li><a href="unternehmen.html">Unternehmen</a></li><li><a href="estriq.html">ESTRIQ</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li></ul>
     </nav>
-    <div class="sx-prog" aria-hidden="true"><i id="sxProg"></i></div>
   </header>
 
-  <!-- Menü (bewusst außerhalb des Headers, damit backdrop-filter es nicht einschließt) -->
+  <!-- Menü (bewusst außerhalb des Headers) -->
   <div class="sx-veil" id="sxVeil" aria-hidden="true"></div>
   <aside class="sx-drawer" id="sxDrawer" aria-label="Menü" aria-hidden="true">
-    <ul><li style="--i:0"><a href="index.html">Home<i aria-hidden="true">›</i></a></li><li style="--i:1"><a href="projekte.html" aria-current="page">Projekte<i aria-hidden="true">›</i></a></li><li style="--i:2"><a href="unternehmen.html">Unternehmen<i aria-hidden="true">›</i></a></li><li style="--i:3"><a href="kontakt.html">Kontakt<i aria-hidden="true">›</i></a></li><li style="--i:4"><a href="impressum.html">Impressum<i aria-hidden="true">›</i></a></li></ul>
+    <ul><li><a href="index.html">Home<i aria-hidden="true">01</i></a></li><li><a href="projekte.html" aria-current="page">Projekte<i aria-hidden="true">02</i></a></li><li><a href="unternehmen.html">Unternehmen<i aria-hidden="true">03</i></a></li><li><a href="estriq.html">ESTRIQ<i aria-hidden="true">04</i></a></li><li><a href="kontakt.html">Kontakt<i aria-hidden="true">05</i></a></li><li><a href="impressum.html">Impressum<i aria-hidden="true">06</i></a></li></ul>
     <div class="sx-dq"><a href="tel:+4917657960759">Anrufen</a><a class="ghost" href="mailto:info@buecking-immobilien.de">E-Mail</a></div>
     <span class="sx-dq-addr">Baumstraße 35A · 27777 Ganderkesee</span>
+    <span class="sx-dq-claim">Gut für die Immobilie. Gut für Sie.</span>
   </aside>
 
   <a class="sx-fab" id="sxFab" href="kontakt.html" aria-label="Kontakt aufnehmen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Kontakt</a>
 
   <main class="sx-main" id="top">
     <section class="pagehead" aria-labelledby="pg-title">
-      <div class="dots" aria-hidden="true"></div>
       <div class="wrap">
-        <p class="kicker rv">Projekte</p>
-        <h1 class="h1 rv" id="pg-title" style="--i:1">Fertiggestellt und vollständig vermietet</h1>
-        <p class="lead rv" style="--i:2">Beide Objekte sind fertig und vermietet. Für 2027 sind zwei weitere Wohnungen in Planung.</p>
+        <h1 class="rv" id="pg-title">Fertiggestellt und vollständig vermietet</h1>
+        <p class="lead rv" style="--i:1">Beide Objekte sind fertig und vermietet. Für 2027 planen wir zwei weitere Wohnungen.</p>
       </div>
     </section>
 
-    <section class="prj" aria-label="Projektübersicht">
+    <section aria-label="Projektübersicht">
       <div class="wrap">
-        <div class="stats rv">
-          <div class="stat"><b data-count="2">2</b><span>Objekte</span></div>
-          <div class="stat"><b data-count="6">6</b><span>Wohnungen</span></div>
-          <div class="stat"><b>+<em data-count="2">2</em></b><span>geplant 2027</span></div>
-        </div>
-
-        <div class="pwrap rv" style="--i:1">
-          <div class="pgrid" id="pgrid">
-            <article class="pc act">
-              <div class="ph">
-                <div class="art" data-slides="4600"><img src="pictures_projects/web/elmeloh-1.jpg" alt="Mehrfamilienhaus in Elmeloh – Bild 1" class="on" decoding="async" width="1400" height="1050"><img src="pictures_projects/web/elmeloh-2.jpg" alt="Mehrfamilienhaus in Elmeloh – Bild 2" class="" decoding="async" loading="lazy" width="1400" height="1050"></div>
-                <div class="badges"><span class="b g">Vermietet</span><span class="b v">Umbauprojekt</span></div>
-                <div class="cnt"><b>5</b><span>Wohnungen</span></div>
-              </div>
-              <div class="pb">
-                <div class="pk">Fertiggestellt 2026</div>
-                <h2>Mehrfamilienhaus in Elmeloh</h2>
-                <div class="pl">Elmeloh, Ganderkesee</div>
-                <p class="pt">Umbau eines über Generationen geführten landwirtschaftlichen Gebäudes zu fünf modernen Wohnungen.</p>
-                <dl class="kf">
-                  <div><dt>Wohnungen</dt><dd>5</dd></div>
-                  <div><dt>Projektart</dt><dd>Umbau im Bestand</dd></div>
-                  <div><dt>Besonderheit</dt><dd>Solaranlage</dd></div>
-                </dl>
-                <div class="done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Alle 5 Wohnungen vermietet</div>
-              </div>
-            </article>
-
-            <article class="pc">
-              <div class="ph">
-                <div class="art" data-slides="5000"><img src="pictures_projects/web/syke-1.jpg" alt="Doppelhaushälfte in Syke – Bild 1" class="on" decoding="async" width="1400" height="787"><img src="pictures_projects/web/syke-2.jpg" alt="Doppelhaushälfte in Syke – Bild 2" class="" decoding="async" loading="lazy" width="1400" height="787"><img src="pictures_projects/web/syke-3.jpg" alt="Doppelhaushälfte in Syke – Bild 3" class="" decoding="async" loading="lazy" width="1400" height="787"></div>
-                <div class="badges"><span class="b g">Vermietet</span><span class="b v">Sanierungsprojekt</span></div>
-                <div class="cnt"><b>1</b><span>Wohnung</span></div>
-              </div>
-              <div class="pb">
-                <div class="pk">Fertiggestellt 2026</div>
-                <h2>Doppelhaushälfte in Syke</h2>
-                <div class="pl">Syke</div>
-                <p class="pt">Komplett sanierte Doppelhaushälfte mit Garten, Terrasse, Balkon und Garage.</p>
-                <dl class="kf">
-                  <div><dt>Wohnung</dt><dd>1, ca. 98 m²</dd></div>
-                  <div><dt>Projektart</dt><dd>Komplett saniert</dd></div>
-                  <div><dt>Besonderheit</dt><dd>Garten mit Gartenhaus, Garage</dd></div>
-                </dl>
-                <div class="done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Wohnung vermietet</div>
-              </div>
-            </article>
-
-            <article class="pc plan">
-              <div class="ph">
-                <div class="art"></div>
-                <div class="badges"><span class="b o"><i class="pulse"></i>In Planung</span><span class="b v">2027</span></div>
-                <div class="cnt"><b>2</b><span>Wohnungen</span></div>
-              </div>
-              <div class="pb">
-                <div class="pk">Geplant für 2027</div>
-                <h2>Zwei weitere Wohnungen</h2>
-                <div class="pl">In Vorbereitung</div>
-                <p class="pt">Neue Wohnungen sind für 2027 in Planung. Interessenten können sich schon jetzt vormerken lassen.</p>
-                <dl class="kf">
-                  <div><dt>Wohnungen</dt><dd>2</dd></div>
-                  <div><dt>Status</dt><dd>In Planung</dd></div>
-                  <div><dt>Zeitraum</dt><dd>2027</dd></div>
-                </dl>
-                <a class="done lnk" href="kontakt.html">Jetzt vormerken lassen <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-              </div>
-            </article>
+        <article class="obj rv">
+          <figure class="frame"><div class="art" data-slides="4600"><img src="pictures_projects/web/elmeloh-1.jpg" alt="Mehrfamilienhaus in Elmeloh, Bild 1" class="on" decoding="async" width="1400" height="1050"><img src="pictures_projects/web/elmeloh-2.jpg" alt="Mehrfamilienhaus in Elmeloh, Bild 2" class="" decoding="async" loading="lazy" width="1400" height="1050"></div></figure>
+          <div>
+            <span class="status">Vermietet · Fertiggestellt 2026</span>
+            <h2>Mehrfamilienhaus in Elmeloh</h2>
+            <p class="place">Elmeloh, Ganderkesee · Umbauprojekt</p>
+            <p>Ein landwirtschaftliches Gebäude, das über Generationen in Familienhand war, ist zu fünf modernen Wohnungen umgebaut.</p>
+            <dl class="facts">
+              <div><dt>Wohnungen</dt><dd>5, alle vermietet</dd></div>
+              <div><dt>Projektart</dt><dd>Umbau im Bestand</dd></div>
+              <div><dt>Besonderheit</dt><dd>Solaranlage</dd></div>
+            </dl>
           </div>
-          <div class="dots-i" id="pdots" aria-label="Objekte"><button type="button" class="on" aria-label="Elmeloh"></button><button type="button" aria-label="Syke"></button><button type="button" aria-label="Planung 2027"></button></div>
-          <p class="swipe" id="swipe" aria-hidden="true"><span>Wischen</span><i></i></p>
-        </div>
+        </article>
+
+        <article class="obj flip rv">
+          <figure class="frame"><div class="art" data-slides="5000"><img src="pictures_projects/web/syke-1.jpg" alt="Doppelhaushälfte in Syke, Bild 1" class="on" decoding="async" width="1400" height="787"><img src="pictures_projects/web/syke-2.jpg" alt="Doppelhaushälfte in Syke, Bild 2" class="" decoding="async" loading="lazy" width="1400" height="787"><img src="pictures_projects/web/syke-3.jpg" alt="Doppelhaushälfte in Syke, Bild 3" class="" decoding="async" loading="lazy" width="1400" height="787"></div></figure>
+          <div>
+            <span class="status">Vermietet · Fertiggestellt 2026</span>
+            <h2>Doppelhaushälfte in Syke</h2>
+            <p class="place">Syke · Sanierungsprojekt</p>
+            <p>Die Doppelhaushälfte ist komplett saniert und hat Garten, Terrasse, Balkon und Garage.</p>
+            <dl class="facts">
+              <div><dt>Wohnung</dt><dd>1, ca. 98 m², vermietet</dd></div>
+              <div><dt>Projektart</dt><dd>Komplett saniert</dd></div>
+              <div><dt>Besonderheit</dt><dd>Garten mit Gartenhaus, Garage</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="obj plan rv">
+          <div class="inner">
+            <span class="status">In Planung · 2027</span>
+            <h2>Zwei weitere Wohnungen</h2>
+            <p class="place">In Vorbereitung</p>
+            <p>Für 2027 planen wir zwei neue Wohnungen. Wer Interesse hat, kann sich schon jetzt vormerken lassen.</p>
+            <p><a class="more" href="kontakt.html">Jetzt vormerken lassen</a></p>
+          </div>
+        </article>
       </div>
     </section>
   </main>
@@ -154,6 +119,6 @@
     <a href="impressum.html">Impressum &amp; Datenschutz</a>
   </footer>
 
-  <script src="assets/site.js?v=2"></script>
+  <script src="assets/site.js?v=4"></script>
 </body>
 </html>

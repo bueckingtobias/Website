@@ -35,10 +35,10 @@
   <link rel="icon" type="image/png" href="/favicon.png" />
   <!-- ===== ENDE SEO ===== -->
 
-  <meta name="theme-color" content="#13281c" />
+  <meta name="theme-color" content="#15271d" />
   <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="assets/chrome.css?v=2" />
-  <link rel="stylesheet" href="assets/site.css?v=3" />
+  <link rel="stylesheet" href="assets/chrome.css?v=4" />
+  <link rel="stylesheet" href="assets/site.css?v=4" />
 </head>
 
 <body class="sx-page">
@@ -47,63 +47,47 @@
       <a class="sx-brand" href="index.html" aria-label="Bücking Immobilien – zur Startseite">
         <img class="sx-logo" src="logo.png" alt="Bücking Immobilien GmbH &amp; Co. KG" width="1088" height="368" />
       </a>
-      <a class="sx-cta" href="kontakt.html">Kontakt</a>
       <button class="sx-burger" id="sxBurger" type="button" aria-expanded="false" aria-controls="sxDrawer" aria-label="Menü öffnen">
         <svg viewBox="0 0 24 24" aria-hidden="true"><line class="l1" x1="3" y1="7" x2="21" y2="7"/><line class="l2" x1="3" y1="12" x2="21" y2="12"/><line class="l3" x1="3" y1="17" x2="21" y2="17"/></svg>
       </button>
     </div>
     <nav class="sx-nav" aria-label="Hauptnavigation">
-      <ul><li><a href="index.html">Home</a></li><li><a href="projekte.html">Projekte</a></li><li><a href="unternehmen.html">Unternehmen</a></li><li><a href="kontakt.html" aria-current="page">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="projekte.html">Projekte</a></li><li><a href="unternehmen.html">Unternehmen</a></li><li><a href="estriq.html">ESTRIQ</a></li><li><a href="kontakt.html" aria-current="page">Kontakt</a></li><li><a href="impressum.html">Impressum</a></li></ul>
     </nav>
-    <div class="sx-prog" aria-hidden="true"><i id="sxProg"></i></div>
   </header>
 
-  <!-- Menü (bewusst außerhalb des Headers, damit backdrop-filter es nicht einschließt) -->
+  <!-- Menü (bewusst außerhalb des Headers) -->
   <div class="sx-veil" id="sxVeil" aria-hidden="true"></div>
   <aside class="sx-drawer" id="sxDrawer" aria-label="Menü" aria-hidden="true">
-    <ul><li style="--i:0"><a href="index.html">Home<i aria-hidden="true">›</i></a></li><li style="--i:1"><a href="projekte.html">Projekte<i aria-hidden="true">›</i></a></li><li style="--i:2"><a href="unternehmen.html">Unternehmen<i aria-hidden="true">›</i></a></li><li style="--i:3"><a href="kontakt.html" aria-current="page">Kontakt<i aria-hidden="true">›</i></a></li><li style="--i:4"><a href="impressum.html">Impressum<i aria-hidden="true">›</i></a></li></ul>
+    <ul><li><a href="index.html">Home<i aria-hidden="true">01</i></a></li><li><a href="projekte.html">Projekte<i aria-hidden="true">02</i></a></li><li><a href="unternehmen.html">Unternehmen<i aria-hidden="true">03</i></a></li><li><a href="estriq.html">ESTRIQ<i aria-hidden="true">04</i></a></li><li><a href="kontakt.html" aria-current="page">Kontakt<i aria-hidden="true">05</i></a></li><li><a href="impressum.html">Impressum<i aria-hidden="true">06</i></a></li></ul>
     <div class="sx-dq"><a href="tel:+4917657960759">Anrufen</a><a class="ghost" href="mailto:info@buecking-immobilien.de">E-Mail</a></div>
     <span class="sx-dq-addr">Baumstraße 35A · 27777 Ganderkesee</span>
+    <span class="sx-dq-claim">Gut für die Immobilie. Gut für Sie.</span>
   </aside>
 
   <main class="sx-main" id="top">
     <section class="pagehead" aria-labelledby="pg-title">
-      <div class="dots" aria-hidden="true"></div>
       <div class="wrap">
-        <p class="kicker rv">Kontakt</p>
-        <h1 class="h1 rv" id="pg-title" style="--i:1">Wir sind für Sie da</h1>
-        <p class="lead rv" style="--i:2">Bücking Immobilien GmbH &amp; Co. KG – schnell erreichbar, verlässlich in der Rückmeldung.</p>
+        <h1 class="rv" id="pg-title">Wir sind für Sie da</h1>
+        <p class="lead rv" style="--i:1">Bücking Immobilien GmbH &amp; Co. KG. Sie erreichen uns schnell, und wir melden uns verlässlich zurück.</p>
       </div>
     </section>
 
-    <section class="ktk" aria-label="Kontaktdaten">
-      <div class="wrap">
-        <div class="kgrid">
-          <article class="kc rv" id="geschaeftsfuehrung" style="--i:0">
-            <img class="face" src="tobias.jpg" alt="Tobias Bücking" width="296" height="296">
-            <div class="kk">Geschäftsführung</div>
-            <h3>Tobias Bücking</h3>
-          </article>
-
-          <article class="kc rv" id="so-erreichen-sie-uns" style="--i:1">
-            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><circle cx="12" cy="18" r="1"/></svg></div>
-            <h3>So erreichen Sie uns</h3>
-            <ul class="crow">
-              <li><span>Telefon</span><b>+49&nbsp;176&nbsp;57960759</b><button type="button" class="cp" data-copy="+49 176 57960759" aria-label="Telefonnummer kopieren">Kopieren</button></li>
-              <li><span>E-Mail</span><b>info@buecking-immobilien.de</b><button type="button" class="cp" data-copy="info@buecking-immobilien.de" aria-label="E-Mail-Adresse kopieren">Kopieren</button></li>
-            </ul>
-            <div class="acts"><a class="btn" href="tel:+4917657960759">Jetzt anrufen</a><a class="btn ghost btn-email" href="mailto:info@buecking-immobilien.de">E-Mail schreiben</a></div>
-          </article>
-
-          <article class="kc rv" id="standort" style="--i:2">
-            <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.4"/></svg></div>
-            <h3>Standort</h3>
-            <div class="map"><iframe src="https://www.google.com/maps?q=53.06272,8.57508&amp;z=14&amp;output=embed" allowfullscreen loading="lazy" title="Karte: Baumstraße 35A, Ganderkesee"></iframe></div>
-            <p class="addr">Baumstraße&nbsp;35A<br>27777&nbsp;Ganderkesee</p>
-            <div class="acts"><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps?q=Baumstra%C3%9Fe%2035A%2C%2027777%20Ganderkesee">In Karten öffnen</a></div>
-          </article>
+    <section aria-label="Kontaktdaten">
+      <div class="wrap contact">
+        <div class="person rv" id="geschaeftsfuehrung">
+          <div class="frame"><img src="tobias.jpg" alt="Tobias Bücking" width="600" height="750"></div>
+          <div><b>Tobias Bücking</b><span>Geschäftsführung</span></div>
         </div>
-        <p class="imp rv"><a href="impressum.html">Impressum &amp; Datenschutz</a></p>
+        <div class="rv" style="--i:1">
+          <ul class="lines" id="so-erreichen-sie-uns">
+            <li><span class="k">Telefon</span><b><a href="tel:+4917657960759">+49&nbsp;176&nbsp;57960759</a></b><button type="button" class="cp" data-copy="+49 176 57960759" aria-label="Telefonnummer kopieren">Kopieren</button></li>
+            <li><span class="k">E-Mail</span><b><a href="mailto:info@buecking-immobilien.de">info@buecking-immobilien.de</a></b><button type="button" class="cp" data-copy="info@buecking-immobilien.de" aria-label="E-Mail-Adresse kopieren">Kopieren</button></li>
+            <li id="standort"><span class="k">Standort</span><b>Baumstraße&nbsp;35A, 27777&nbsp;Ganderkesee</b><span></span></li>
+          </ul>
+          <div class="btns"><a class="btn" href="tel:+4917657960759">Jetzt anrufen</a><a class="btn line btn-email" href="mailto:info@buecking-immobilien.de">E-Mail schreiben</a><a class="btn line" target="_blank" rel="noopener" href="https://www.google.com/maps?q=Baumstra%C3%9Fe%2035A%2C%2027777%20Ganderkesee">In Karten öffnen</a></div>
+          <div class="map frame"><iframe src="https://www.google.com/maps?q=53.06272,8.57508&amp;z=14&amp;output=embed" allowfullscreen loading="lazy" title="Karte: Baumstraße 35A, Ganderkesee"></iframe></div>
+        </div>
       </div>
     </section>
   </main>
@@ -113,6 +97,6 @@
     <a href="impressum.html">Impressum &amp; Datenschutz</a>
   </footer>
 
-  <script src="assets/site.js?v=2"></script>
+  <script src="assets/site.js?v=4"></script>
 </body>
 </html>
