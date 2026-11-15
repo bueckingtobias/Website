@@ -95,14 +95,14 @@ body.sx-page main .art img.on{opacity:1}
 .quote{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,3fr);gap:clamp(28px,5vw,72px);align-items:end}
 .quote blockquote{margin:0;font-family:var(--font-display);font-size:clamp(26px,3.6vw,46px);line-height:1.22;letter-spacing:-.005em}
 .quote .who{font-size:14px;color:var(--c-ink-soft)}
-.quote .who .frame{aspect-ratio:1/1;margin-bottom:14px;max-width:220px}
+.quote .who .frame{aspect-ratio:1/1}
+.quote .who .print{max-width:220px;margin-bottom:14px}
 .quote .who b{display:block;font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--c-ink)}
 .quote + .btns{margin-top:40px}
 
 /* ---------- Zweispalter (ESTRIQ-Hinweis u. a.) ---------- */
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
 .split h2{margin-bottom:18px}
-.split .frame{aspect-ratio:4/3}
 
 /* ---------- Seitenkopf (Unterseiten) ---------- */
 .pagehead{padding-block:clamp(40px,6vw,88px) clamp(36px,5vw,64px)}
@@ -114,7 +114,7 @@ body.sx-page main .art img.on{opacity:1}
 /* ---------- Projekte ---------- */
 .obj{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4.5vw,64px);align-items:start;padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--c-line)}
 .obj:first-of-type{border-top:1px solid var(--c-ink-soft)}
-.obj.flip .frame{order:2}
+.obj.flip .print{order:2}
 .obj .frame{aspect-ratio:3/2}
 .obj h2{margin-bottom:6px}
 .obj .place{color:var(--c-ink-soft);margin-bottom:18px}
@@ -123,7 +123,6 @@ body.sx-page main .art img.on{opacity:1}
 .facts div{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--c-line)}
 .facts dt{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--c-ink-soft);padding-top:4px}
 .facts dd{margin:0}
-.obj.plan{grid-template-columns:minmax(0,1fr)}
 .obj.plan .inner{max-width:36em}
 .obj.plan .more{margin-top:22px}
 
@@ -141,6 +140,7 @@ body.sx-page main .art img.on{opacity:1}
 /* ---------- Kontakt ---------- */
 .contact{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:start}
 .contact .person .frame{aspect-ratio:4/5}
+.contact .person .print{rotate:-.6deg}
 .contact .person b{display:block;margin-top:16px;font-family:var(--font-display);font-weight:400;font-size:26px}
 .contact .person span{font-size:14px;color:var(--c-ink-soft)}
 .lines{list-style:none;margin:0;padding:0;border-top:1px solid var(--c-ink-soft)}
@@ -156,9 +156,7 @@ body.sx-page main .art img.on{opacity:1}
 .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 
 /* ---------- ESTRIQ ---------- */
-.shots{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,3fr);gap:clamp(18px,3vw,40px);align-items:end}
-.shots .frame{aspect-ratio:auto}
-body.sx-page main .shots .frame img{height:auto}
+.shots{max-width:980px}
 .points{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);border-top:1px solid var(--c-ink-soft)}
 .points li{padding:20px 0;border-bottom:1px solid var(--c-line)}
 .points b{display:block;font-family:var(--font-display);font-weight:400;font-size:24px;line-height:1.2;margin-bottom:6px}
@@ -173,19 +171,71 @@ body.sx-page main .shots .frame img{height:auto}
 .legal a{color:var(--c-accent);text-underline-offset:3px}
 .legal .stand{margin-top:32px;font-style:italic;color:var(--c-ink-soft)}
 
+/* ==========================================================================
+   Handarbeit: Papier, Abzüge, Stempel, Handschrift, Skizzen
+   Bewusst sparsam eingesetzt – wenige Akzente pro Seite.
+   ========================================================================== */
+/* feine Papierstruktur über der Grundfläche */
+body.sx-page{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* Foto als eingeklebter Abzug */
+.print{background:var(--c-paper);padding:10px 10px 46px;rotate:-.8deg;box-shadow:0 1px 2px var(--c-shadow),0 22px 34px -20px var(--c-shadow)}
+.print.r{rotate:.7deg}
+.print .frame{border:0}
+.print .note{position:absolute;left:14px;right:14px;bottom:8px;font-family:var(--font-hand);font-size:24px;line-height:1.2;color:var(--c-accent-ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.print{position:relative}
+.print.small{padding:6px 6px 6px}
+
+/* Handschrift */
+.hand{font-family:var(--font-hand);font-weight:500;line-height:1.15;color:var(--c-accent)}
+.sign{display:block;font-family:var(--font-hand);font-weight:500;font-size:clamp(34px,4vw,46px);line-height:1;color:var(--c-ink);rotate:-3deg;transform-origin:left bottom;margin:6px 0 10px;white-space:nowrap}
+.aside-note{display:inline-flex;align-items:flex-start;gap:10px;margin-top:22px;font-family:var(--font-hand);font-size:25px;line-height:1.1;color:var(--c-accent);rotate:-1.5deg}
+.aside-note svg{scale:1 -1;width:46px;height:30px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* von Hand gezogener Strich */
+.stroke{display:block;width:min(100%,340px);height:12px;margin:6px 0 20px;stroke:var(--c-accent);fill:none;stroke-width:2;stroke-linecap:round;overflow:visible}
+.stroke path{vector-effect:non-scaling-stroke}
+
+/* Stempel */
+.status{rotate:-2deg;border:2px solid var(--c-accent);border-radius:3px;padding:6px 11px 5px;font-weight:700;letter-spacing:.2em;outline:1px solid var(--c-accent);outline-offset:2px;opacity:.92}
+
+/* Strichzeichnungen */
+.sketch{display:block;stroke:var(--c-ink);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.sketch .thin{stroke-width:.8;stroke:var(--c-ink-soft)}
+.sketch .gold{stroke:var(--c-accent)}
+.sketch.dash path,.sketch.dash polyline{stroke-dasharray:3.5 3.5;stroke:var(--c-accent)}
+.ledger td.s{width:clamp(74px,11vw,132px);padding-right:clamp(12px,2vw,28px)}
+.ledger td.s .sketch{width:100%;height:auto}
+.obj.plan{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center}
+.obj.plan .sketch{width:min(100%,360px);height:auto;justify-self:center}
+
+/* Geräte */
+.devices{position:relative;container-type:inline-size;padding:0 9% 7% 0}
+.device{position:relative;background:var(--c-device);box-shadow:0 0 0 1px var(--c-device-edge),0 30px 50px -26px var(--c-shadow)}
+body.sx-page main .device img{display:block;width:100%;height:auto}
+.device.ipad{padding:2.4cqw;border-radius:4cqw}
+.device.ipad img{border-radius:1.8cqw}
+.device.ipad::before{content:"";position:absolute;left:1.05cqw;top:50%;width:.7cqw;height:.7cqw;border-radius:50%;background:var(--c-device-edge);translate:0 -50%}
+.device.iphone{position:absolute;right:0;bottom:0;width:25%;padding:1.1cqw;border-radius:4.6cqw}
+.device.iphone img{border-radius:3.6cqw}
+.device.iphone::before{content:"";position:absolute;left:50%;top:2cqw;width:7cqw;height:1.9cqw;border-radius:2cqw;background:var(--c-device);translate:-50% 0;z-index:1}
+
 /* ---------- Tablet / Handy ---------- */
 @media(max-width:899px){
   body.sx-page{font-size:16px}
-  .hero-grid,.quote,.split,.obj,.contact,.shots{grid-template-columns:minmax(0,1fr)}
+  .hero-grid,.quote,.split,.obj,.contact{grid-template-columns:minmax(0,1fr)}
   .hero .frame{aspect-ratio:3/2}
-  .obj.flip .frame{order:0}
+  .obj.flip .print{order:0}
+  .obj.plan{grid-template-columns:minmax(0,1fr)}
+  .obj.plan .sketch{justify-self:start;width:220px}
+  .print .note{font-size:21px}
+  .devices{padding:0 6% 9% 0}
+  .device.iphone{width:29%}
   .rows li{grid-template-columns:2.6rem minmax(0,1fr);gap:8px 12px}
   .rows li p{grid-column:2}
   .cols3{grid-template-columns:minmax(0,1fr);gap:32px}
   .prose{columns:1}
   .chron > div{grid-template-columns:minmax(0,1fr);gap:12px}
-  .quote .who{display:grid;grid-template-columns:88px minmax(0,1fr);gap:16px;align-items:center}
-  .quote .who .frame{margin:0}
   .contact .person{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:end}
   .contact .person b{margin-top:0}
   .lines li{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center}
@@ -194,9 +244,10 @@ body.sx-page main .shots .frame img{height:auto}
   .lines li > span:empty{display:none}
   .map{aspect-ratio:4/3}
   .points{grid-template-columns:minmax(0,1fr)}
-  .shots .phone{max-width:240px}
   .ledger th{width:auto}
   .ledger td.k{display:none}
+  .quote .who{display:block}
+  .quote .who .print{max-width:150px;margin-bottom:14px}
   .btns .btn{flex:1 1 auto}
 }
 @media(max-width:380px){

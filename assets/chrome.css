@@ -21,11 +21,17 @@
   /* Schriften (Systemschriften, keine externen Fonts) */
   --font-display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
   --font-body:"Avenir Next","Avenir","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-hand:"Caveat","Segoe Script","Bradley Hand",cursive;   /* Handschrift, lokal eingebunden */
+  --c-paper:#f1ead9;       /* Fotopapier */
+  --c-shadow:rgba(0,0,0,.45);
+  --c-device:#0a0d0b;      /* Geräterahmen */
+  --c-device-edge:#4a5a50;
   /* Maße */
   --header-h:92px; --header-now:92px; --footer-h:64px;
   --safe-bottom:env(safe-area-inset-bottom,0px);
   --ease:cubic-bezier(.2,.7,.2,1);
 }
+@font-face{font-family:"Caveat";src:url(fonts/caveat.woff) format("woff");font-weight:400 700;font-display:swap}
 html{scroll-padding-top:calc(var(--header-h) + 16px)}
 
 /* ---------- Header (fix) ---------- */
